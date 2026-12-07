@@ -1,0 +1,98 @@
+{
+  "_note1": "KEEP THIS FILE! Check it into a version control system (VCS) like git.",
+  "_note2": "ObjectBox manages crucial IDs for your object model. See docs for details.",
+  "_note3": "If you have VCS merge conflicts, you must resolve them according to ObjectBox docs.",
+  "entities": [
+    {
+      "id": "1:7419410513943209925",
+      "lastPropertyId": "13:2176039698430199967",
+      "name": "KnowledgeChunk",
+      "properties": [
+        {
+          "id": "1:8774540760133271598",
+          "name": "id",
+          "type": 6,
+          "flags": 1
+        },
+        {
+          "id": "2:3233644527877562107",
+          "name": "documentId",
+          "indexId": "1:205431411425042674",
+          "type": 9,
+          "flags": 2048
+        },
+        {
+          "id": "3:8288131240048924925",
+          "name": "documentTitle",
+          "type": 9
+        },
+        {
+          "id": "4:1794989300985780956",
+          "name": "section",
+          "type": 9
+        },
+        {
+          "id": "5:8119163496218246959",
+          "name": "position",
+          "type": 5
+        },
+        {
+          "id": "6:195992169763093129",
+          "name": "text",
+          "type": 9
+        },
+        {
+          "id": "7:3026437099560157544",
+          "name": "searchText",
+          "type": 9
+        },
+        {
+          "id": "8:221674907414636483",
+          "name": "contentHash",
+          "type": 9
+        },
+        {
+          "id": "9:8570899201324426816",
+          "name": "onDeviceEmbedding",
+          "indexId": "2:5718361722568081668",
+          "type": 28,
+          "flags": 8
+        },
+        {
+          "id": "10:7351155701028962384",
+          "name": "geminiEmbedding",
+          "indexId": "3:2887617399488479715",
+          "type": 28,
+          "flags": 8
+        },
+        {
+          "id": "11:4623327220906763073",
+          "name": "onDeviceEmbeddingModel",
+          "type": 9
+        },
+        {
+          "id": "12:972613843465997867",
+          "name": "geminiEmbeddingModel",
+          "type": 9
+        },
+        {
+          "id": "13:2176039698430199967",
+          "name": "sourceUrl",
+          "type": 9
+        }
+      ],
+      "relations": []
+    }
+  ],
+  "lastEntityId": "1:7419410513943209925",
+  "lastIndexId": "3:2887617399488479715",
+  "lastRelationId": "0:0",
+  "lastSequenceId": "0:0",
+  "modelVersion": 5,
+  "modelVersionParserMinimum": 5,
+  "retiredEntityUids": [],
+  "retiredIndexUids": [],
+  "retiredPropertyUids": [],
+  "retiredRelationUids": [],
+  "version": 1
+}

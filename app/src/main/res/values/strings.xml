@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RAG Nativo</string>
+    <string name="screen_title">Assistente Mobile</string>
+    <string name="screen_subtitle">Respostas com base na documentação local de Android, Kotlin e Flutter</string>
+
+    <string name="mode_on_device">No aparelho</string>
+    <string name="mode_gemini">Gemini</string>
+
+    <string name="index_idle">Preparando…</string>
+    <string name="index_syncing">Lendo os documentos…</string>
+    <string name="index_model_missing">Para buscar no aparelho, baixe o modelo de embeddings EmbeddingGemma (%1$d MB). O download é feito uma vez e fica só neste aparelho.</string>
+    <string name="index_download_action">Baixar modelo</string>
+    <string name="index_downloading">Baixando o modelo: %1$d de %2$d MB</string>
+    <string name="index_indexing">Indexando trechos: %1$d de %2$d</string>
+    <string name="index_ready">%1$d trechos prontos para busca</string>
+    <string name="index_ready_with_time">%1$d trechos prontos · %2$d indexados agora em %3$s</string>
+    <string name="index_failed">Não foi possível preparar a busca. %1$s</string>
+    <string name="action_retry">Tentar de novo</string>
+
+    <string name="empty_title">Pergunte sobre desenvolvimento mobile</string>
+    <string name="empty_message">O app busca os trechos mais parecidos com a sua pergunta no banco vetorial local e envia só eles, junto com a pergunta, para o Gemini responder, citando as fontes.</string>
+    <string name="empty_topics">A base local tem 6 documentos: Jetpack Compose, Kotlin para Android, Coroutines e Flow, arquitetura de apps Android, ciclo de vida no Android e Flutter. Para outros assuntos, o Gemini responde com o conhecimento geral dele, e a resposta aparece marcada como sem base nos documentos.</string>
+    <string-array name="suggestions">
+        <item>O que é o Jetpack Compose?</item>
+        <item>Qual dispatcher usar para acessar o banco de dados?</item>
+        <item>O ViewModel sobrevive quando giro a tela?</item>
+        <item>Como o Flutter chama código nativo?</item>
+        <item>O que é Kubernetes?</item>
+    </string-array>
+
+    <string name="question_hint">Pergunte sobre Android, Kotlin ou Flutter</string>
+    <string name="action_send">Enviar</string>
+    <string name="action_stop">Parar</string>
+
+    <string name="answer_searching">Buscando nos documentos…</string>
+    <string name="answer_writing">Escrevendo…</string>
+    <string name="answer_general_knowledge">Sem base nos documentos: resposta do conhecimento geral do Gemini</string>
+    <string name="answer_stopped">Resposta interrompida.</string>
+    <string name="answer_failed">A resposta falhou. %1$s</string>
+    <string name="answer_sources">Fontes</string>
+    <string name="answer_metrics">Embedding %1$s · busca %2$s · 1º token %3$s · geração %4$s</string>
+    <string name="metric_empty">—</string>
+    <string name="metric_millis">%1$d ms</string>
+    <string name="metric_seconds">%1$.1f s</string>
+    <string name="source_label">[%1$d] %2$s › %3$s</string>
+    <string name="source_distance">distância %1$.2f</string>
+    <plurals name="source_keywords">
+        <item quantity="one">%1$d palavra-chave</item>
+        <item quantity="other">%1$d palavras-chave</item>
+    </plurals>
+
+    <string name="failure_proxy_unavailable">Não foi possível falar com o proxy. Confira se ele está rodando.</string>
+    <string name="failure_key_rejected">O Gemini recusou a chave da API do proxy.</string>
+    <string name="failure_model_not_found">O modelo configurado no proxy não está disponível para esta chave.</string>
+    <string name="failure_quota_exceeded">A cota gratuita do Gemini acabou por agora.</string>
+    <string name="failure_rate_limited">Muitos pedidos seguidos. Aguarde um minuto.</string>
+    <string name="failure_blocked">O conteúdo foi bloqueado pelos filtros de segurança do Gemini.</string>
+    <string name="failure_interrupted">A conexão caiu no meio da resposta.</string>
+    <string name="failure_download_failed">O download do modelo falhou.</string>
+    <string name="failure_model_integrity">O arquivo baixado não confere com o SHA-256 esperado e foi descartado.</string>
+    <string name="failure_insufficient_storage">Não há espaço livre suficiente no aparelho.</string>
+    <string name="failure_on_device_embedding">O modelo de embeddings do aparelho falhou.</string>
+    <string name="failure_unexpected">Ocorreu um erro inesperado.</string>
+</resources>
