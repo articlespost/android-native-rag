@@ -29,7 +29,7 @@ Este repositório acompanha o artigo **"RAG Mobile Nativo: Buscas Semânticas e 
 - busca híbrida, limiar de relevância e citações;
 - como fazer o mesmo no Flutter.
 
-🔗 **Leia o artigo completo no LinkedIn:** *(link em breve)*
+🔗 **Leia o artigo completo no LinkedIn:** [RAG Mobile Nativo: Buscas Semânticas e Contexto com Banco Vetorial e MVVM](https://www.linkedin.com/pulse/rag-mobile-nativo-buscas-sem%C3%A2nticas-e-contexto-com-banco-sim%C3%B5es-7tmne/)
 
 ---
 
